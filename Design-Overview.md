@@ -12,4 +12,50 @@ To help students cope with this dilemma effectively, we have designed a solution
 Through this project, we hope to effectively alleviate students' anxiety during presentations and enable them to express themselves more confidently in the classroom.
 
 # Design Progress
-After the team was formed in the sixth week, we chose a topic we were all interested in - ‘Social anxiety faced by college students in their daily campus life’ as the research direction of the team project based on the problem areas recommended by the teaching team. In order to explore this issue more deeply, we plan to understand the needs of our target users through both questionnaires and interviews. The following is the outline of the interviews and the questionnaire that our team prepared:
+After the team was formed in the sixth week, we chose a topic we were all interested in - ‘Social anxiety faced by college students in their daily campus life’ as the research direction of the team project based on the problem areas recommended by the teaching team. In order to explore this issue more deeply, we plan to understand the needs of our target users through both questionnaires and interviews. In the process, we collected 21 questionnaires and conducted in-depth interviews with 6 university students. Below are the details of the questionnaire data we collected and the interview transcripts:
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question1.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question2.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question3.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question4.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question5.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question6.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question7.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question8.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question9.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question10.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question11.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript1_Page_1.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript1_Page_2.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript2_Page_1.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript2_Page_2.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript3_Page_1.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript3_Page_2.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript4_Page_1.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript4_Page_2.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript5_Page_1.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript5_Page_2.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript5_Page_3.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript6_Page_1.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript6_Page_2.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript6_Page_3.jpg)
+Through in-depth analyses of these data, we found that college students commonly experience social anxiety in the campus environment, especially in specific scenarios, such as public speaking, group discussions, and face-to-face social interactions. The majority of respondents indicated that when speaking in class, they tended to worry about expressing themselves inappropriately or were afraid of being criticised, thus further exacerbating their anxiety. For example, some students mentioned that they were often afraid to actively participate in group discussions for fear of saying the wrong thing or being rejected by their peers.
+
+Further analyses showed that the main triggers of social anxiety included worries about one's own performance, fear of being misunderstood, and hypersensitivity to others' evaluations. Anxiety was particularly acute when students interacted with new peers or faced cultural differences. Many students feel stressed when they worry that their performance in public or in team activities will not meet the expectations of others. For example, during presentations, some students feel anxious because of poor language fluency or fear of making mistakes. In the face of these anxieties, most students use coping strategies such as deep breathing, interacting with familiar friends, or reducing their social activities; however, these methods only provide short-term relief and do not address the root cause of the problem.
+
+After analysing the data, our team had further discussions and decided to narrow the problem space to ‘how to help college students reduce social anxiety during classroom presentations’. This decision was based on feedback from user research, which showed that classroom presentations were the most common scenario in which college students felt socially anxious.
+
+After identifying the specific problem, our team brainstormed solutions.
+![](https://github.com/Kr1sHao/GameScience/blob/main/Prototyping%20Process%20Builds/Prototype%20Ideation%20Brainstorming.jpg)
+After discussions, we envisioned a project prototype that combines the concepts of social and mobile applications. The prototype is a mobile application with a teleprompter webpage with multiplayer online and encouragement features. When a user is giving a classroom presentation, students or friends offstage can send encouraging words and emoticons through the app to help ease the speaker's anxiety in the moment. We completed the design sketches and high fidelity prototypes for the first version of the project prototype before the week 8 stand-up meeting:
+【图片证据】
+
+After completing the first version of the design, we invited the users who participated in the initial research to conduct user testing of our Figma prototype. Most of the users gave feedback that typing and sending encouraging messages during a speech tends to distract the audience, and even makes the speaker mistakenly think that he/she is not performing well, which in turn increases anxiety. In addition, some users pointed out that when the speaker is on stage, most of his/her attention is focused on the content of the speech, and he/she is not able to read the encouragement messages.
+【图片证据】
+
+Based on this feedback, we iterated on the prototype to optimise it. We replaced the original textual encouragement feature with a physical device, designing a device consisting of multiple buttons and a servo labelled with an encouragement emoticon. The users of the device are audience members sitting at the same table, and only the collaboration of these audience members can make the encouragement device work effectively. When the audience wants to provide encouragement to the speaker, they can press their respective buttons. For each button pressed, the servo rotates at a certain angle until, after everyone has pressed their buttons, the servo displays an encouragement model that conveys support and encouragement to the speaker. This design avoids the problem of audience typing distraction.
+
+In addition, we retained the design of the teleprompter page and added a linkage effect with the physical encouragement device: when a button in the encouragement device is pressed, the speaker's teleprompter interface will synchronously display an encouraging emoticon and preset words of encouragement.
+
+With a clear iterative direction, we crafted and mapped out detailed storyboards to clearly define the core functionality and user experience path of the prototype. Based on these design plans, we smoothly pushed forward the development work and finally successfully completed the construction of the functional prototype.
+【图片证据】
+
