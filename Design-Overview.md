@@ -45,7 +45,7 @@ Further analyses showed that the main triggers of social anxiety included worrie
 After analysing the data, our team further discussed and decided to focus the problem space on ‘how to help college students alleviate social anxiety during classroom presentations’. This decision was based on feedback from user research, which showed that classroom presentations were the most common scenario in which college students felt socially anxious. In addition, we built a clear Persona based on the insights from the user study to help us better understand the needs and pain points of our target users, which provided strong support for the subsequent design decisions.
 ![](https://github.com/Kr1sHao/GameScience/blob/main/Prototyping%20Process%20Builds/Persona.png)
 
-After identifying the specific problem, our team brainstormed solutions.
+Once we identified the specific problem, our team engaged in brainstorming sessions to explore potential solutions. 
 ![](https://github.com/Kr1sHao/GameScience/blob/main/Prototyping%20Process%20Builds/Prototype%20Ideation%20Brainstorming.jpg)
 After discussions, we envisioned a project prototype that combines the concepts of social and mobile applications. The prototype is a mobile application with a teleprompter webpage with multiplayer online and encouragement features. When a user is giving a classroom presentation, students or friends offstage can send encouraging words and emoticons through the app to help ease the speaker's anxiety in the moment. We completed the design sketches and high fidelity prototypes for the first version of the project prototype before the week 8 stand-up meeting:
 【图片证据】
