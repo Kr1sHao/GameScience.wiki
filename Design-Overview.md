@@ -63,7 +63,7 @@ With a clear iterative direction, we crafted and mapped out detailed storyboards
 ![](https://github.com/Kr1sHao/GameScience/blob/main/Prototyping%20Process%20Builds/Final%20Prototype.jpg)
 
 # Contribution
-Wang Liao: User Research, Prototype Development, Poster Design, User Testing, Prototype Ideation
-Kris Yang: Prototype Develoment, Poster Design, Persona, User Testing, Prototype Ideation，Prototype Design
-Xulong Wen: Literature review, User Research, Storyboard, Prototype Ideation, Ethical Analysis
+Wang Liao: User Research, Prototype Development, Poster Design, User Testing, Prototype Ideation\n
+Kris Yang: Prototype Develoment, Poster Design, Persona, User Testing, Prototype Ideation，Prototype Design\n
+Xulong Wen: Literature review, User Research, Storyboard, Prototype Ideation, Ethical Analysis\n
 Haoxin Fan: Literature review, User Research, Prototype Ideation
