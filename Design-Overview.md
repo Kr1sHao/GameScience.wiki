@@ -2,7 +2,8 @@
 ![](https://github.com/Kr1sHao/GameScience/blob/main/Poster/GameScience-SPEECHEASY-Poster.jpg)
 
 # Prototype
-[Codebase](https://github.com/Kr1sHao/GameScience/tree/main/Codebase)
+[Prototype Codebase](https://github.com/Kr1sHao/GameScience/tree/main/Codebase)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Prototyping%20Process%20Builds/Final%20Prototype.jpg)
 
 # Summary
 In our team project, we focused on addressing the problem space of ‘social anxiety in classroom presentations for college students’. Social anxiety is a common challenge for many students in their daily lives on campus, especially when they have to stand up in front of a crowd and give a classroom presentation. Whether it's a group presentation or an individual speech, many students feel a tremendous amount of pressure from the attention of their peers and instructors, which can lead to typical symptoms of social anxiety, such as rapid heart rate, confused thinking, and speech impediments. This anxiety not only affects students' academic performance, but also weakens their self-confidence and future communication skills in the workplace.
@@ -61,3 +62,8 @@ With a clear iterative direction, we crafted and mapped out detailed storyboards
 ![](https://github.com/Kr1sHao/GameScience/blob/main/Prototyping%20Process%20Builds/Storyboard.png)
 ![](https://github.com/Kr1sHao/GameScience/blob/main/Prototyping%20Process%20Builds/Final%20Prototype.jpg)
 
+# Contribution
+Wang Liao: User Research, Prototype Development, Poster Design, User Testing, Prototype Ideation
+Kris Yang: Prototype Develoment, Poster Design, Persona, User Testing, Prototype Ideation，Prototype Design
+Xulong Wen: Literature review, User Research, Storyboard, Prototype Ideation, Ethical Analysis
+Haoxin Fan: Literature review, User Research, Prototype Ideation
