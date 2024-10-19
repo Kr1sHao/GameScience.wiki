@@ -7,7 +7,9 @@ Social anxiety disorders are highly prevalent, especially among adolescents and 
 The impact of social anxiety disorder is exacerbated by modern social expectations and pressures to compete, so understanding these psychosocial phenomena in their social and cultural context is important for designing effective interventions and treatments. This not only helps improve an individual's social performance, but also alleviates the negative mental health problems caused by anxiety.
 
 [1]Blöte, A. W., Kint, M. J. W., Miers, A. C., & Westenberg, P. M. (2009). The relation between public speaking anxiety and social anxiety: A review. Journal of Anxiety Disorders, 23(3), 305-313. [https://doi.org/https://doi.org/10.1016/j.janxdis.2008.11.007](https://doi.org/https:/doi.org/10.1016/j.janxdis.2008.11.007)
+
 [2]Social Anxiety Disorder(National Institute of Mental Health) https://www.nimh.nih.gov/health/statistics/social-anxiety-disorder
+
 [3]Hofmann, S. G., & Smits, J. A. (2008). Cognitive-behavioral therapy for adult anxiety disorders: a meta-analysis of randomized placebo-controlled trials. Journal of clinical psychiatry, 69(4), 621. 
 
 First, the study by Harvey et al. highlights the tendency of socially anxious individuals to focus internally on self-monitoring when faced with social situations such as public speaking, leading to negative evaluations of their own performance. This research points to the ability to correct socially anxious people's distorted perceptions of their self-performance through, for example, video feedback, thereby improving their self-evaluations. This finding provides theoretical support for the design of our first web prototype, particularly the teleprompter and friends-and-family encouragement features, which can improve students' perceptions of performance and reduce anxiety by enhancing positive feedback.
