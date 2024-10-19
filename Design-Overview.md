@@ -2,7 +2,7 @@
 ![](https://github.com/Kr1sHao/GameScience/blob/main/Poster/GameScience-SPEECHEASY-Poster.jpg)
 
 # Prototype
-
+[Codebase](https://github.com/Kr1sHao/GameScience/tree/main/Codebase)
 
 # Summary
 Social anxiety is a major challenge that many students face during their college campus life. Whether it is feeling nervous when interacting with classmates or feeling rushed in unfamiliar social situations, social anxiety has become one of the common problems affecting the mental health of college students and the quality of campus life. In daily campus life, this anxiety often manifests itself in the form of fear of attention, fear that one will say the wrong thing or perform poorly, and fear of negative comments and criticism from others.
