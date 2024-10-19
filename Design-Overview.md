@@ -58,5 +58,6 @@ Based on this feedback, we iterated on the prototype to optimise it. We replaced
 In addition, we retained the design of the teleprompter page and added a linkage effect with the physical encouragement device: when a button in the encouragement device is pressed, the speaker's teleprompter interface will synchronously display an encouraging emoticon and preset words of encouragement.
 
 With a clear iterative direction, we crafted and mapped out detailed storyboards to clearly define the core functionality and user experience path of the prototype. Based on these design plans, we smoothly pushed forward the development work and finally successfully completed the construction of the functional prototype.
-【图片证据】
+![](https://github.com/Kr1sHao/GameScience/blob/main/Prototyping%20Process%20Builds/Storyboard.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Prototyping%20Process%20Builds/Final%20Prototype.jpg)
 
