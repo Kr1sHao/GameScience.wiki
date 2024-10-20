@@ -6,16 +6,16 @@ We have designed web tools that may be collecting sensitive data from users, and
 ### Informed Consent
 Users must be fully aware of what data will be collected, what it will be used for, and who will have access to it. Explicit consent needs to be provided by the user before the tool can be used.
 
-### Data security
+### Data Security
 Tools must ensure strong security measures to prevent unauthorized access or disclosure of data. Measures such as encryption, secure data storage and data anonymization should be considered.
 
 ### Privacy
 Users should have the right to control the data they share, especially data involving messages from friends and family. At the same time, they should be able to delete their data at any time.
 
-### Emotional and psychological impact
+### Emotional and Psychological Impact
 Our prototype is designed to provide positive feedback to students suffering from social anxiety, but it is important to ensure that the tool does not unintentionally cause harm:
 
-Pressure to perform: <br/>
+Pressure to Perform: <br/>
 While the thumbs-up device is designed to boost students' confidence, it also has the potential to make some students feel more pressured by focusing too much on feedback. For this reason, the tools should emphasize support rather than evaluation, and we designed a protection feature to prevent distraction or frequent use of the encouragement device by the audience, so that each user can only touch it once in a row, and only after another audience member has touched it can they click on the touch again to create a response, thus restraining the audience from frequent manipulation that could lead to distraction.
 
 Tool Dependency: <br/>
