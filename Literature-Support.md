@@ -64,10 +64,10 @@ These literatures not only provide theoretical support for our prototype designs
 
 
 
-[1]Harvey, A. G., Clark, D. M., Ehlers, A., & Rapee, R. M. (2000). Social anxiety and self-impression: Cognitive preparation enhances the beneficial effects of video feedback following a stressful social task. Behaviour Research and Therapy, 38(12), 1183-1192.
+[4]Harvey, A. G., Clark, D. M., Ehlers, A., & Rapee, R. M. (2000). Social anxiety and self-impression: Cognitive preparation enhances the beneficial effects of video feedback following a stressful social task. Behaviour Research and Therapy, 38(12), 1183-1192.
  https://doi.org/10.1016/S0005-7967(99)00148-5
 
-[2]Ryan, J. L., & Masia Warner, C. (2012). Treating adolescents with social anxiety disorder in schools. Child and Adolescent Psychiatric Clinics of North America, 21(1), 105-118.
+[5]Ryan, J. L., & Masia Warner, C. (2012). Treating adolescents with social anxiety disorder in schools. Child and Adolescent Psychiatric Clinics of North America, 21(1), 105-118.
 
-[3]Hofmann, S. G. (2007). Cognitive factors that maintain social anxiety disorder: A comprehensive model and its treatment implications. Cognitive Behaviour Therapy, 36(4), 193-209.
+[6]Hofmann, S. G. (2007). Cognitive factors that maintain social anxiety disorder: A comprehensive model and its treatment implications. Cognitive Behaviour Therapy, 36(4), 193-209.
  https://doi.org/10.1080/16506070701421313
