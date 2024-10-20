@@ -52,7 +52,7 @@ After discussions, we envisioned a project prototype that combines the concepts 
 【图片证据】
 
 After completing the first version of the design, we invited the users who participated in the initial research to conduct user testing of our Figma prototype. Most of the users gave feedback that typing and sending encouraging messages during a speech tends to distract the audience, and even makes the speaker mistakenly think that he/she is not performing well, which in turn increases anxiety. In addition, some users pointed out that when the speaker is on stage, most of his/her attention is focused on the content of the speech, and he/she is not able to read the encouragement messages.
-【图片证据】
+
 
 Based on this feedback, we iterated on the prototype to optimise it. We replaced the original textual encouragement feature with a physical device, designing a device consisting of multiple buttons and a servo labelled with an encouragement emoticon. The users of the device are audience members sitting at the same table, and only the collaboration of these audience members can make the encouragement device work effectively. When the audience wants to provide encouragement to the speaker, they can press their respective buttons. For each button pressed, the servo rotates at a certain angle until, after everyone has pressed their buttons, the servo displays an encouragement model that conveys support and encouragement to the speaker. This design avoids the problem of audience typing distraction.
 
