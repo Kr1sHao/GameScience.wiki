@@ -58,7 +58,7 @@ In summary, these three literatures support the design concepts of our two proto
 
 1.The teleprompter and friends and family support functions in the Web prototype: video-based feedback with cognitive preparation can improve the negative perception of social anxiety sufferers about self-performance, enable them to get more positive feedback, and alleviate their anxiety.
 
-2. Physical feedback device design: through immediate positive feedback and encouragement among classmates, it simulates the effect of exposure therapy and helps speakers gradually adapt to public speaking situations and reduce anxiety.
+2.Physical feedback device design: through immediate positive feedback and encouragement among classmates, it simulates the effect of exposure therapy and helps speakers gradually adapt to public speaking situations and reduce anxiety.
 
 These literatures not only provide theoretical support for our prototype designs, but also provide effective references and validation on how to actually implement these designs.
 
