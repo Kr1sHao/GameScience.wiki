@@ -5,7 +5,7 @@
 4. Prototype Iteration & Development: Wang Liao, Kris Yang<br/>
 5. Storyboard: Xulong Wen<br/>
 
-## Nest Steps:
+## Nest Step:
 1. Exhibition Poster Design: Kris Yang<br/>
 2. Exhibition Poster Content: Wang Liao<br/>
 3. Exhibition Poster Print: Kris Yang<br/>
