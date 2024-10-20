@@ -4,13 +4,13 @@ The ethical implications of prototyping and implementation were considered durin
 We have designed web tools that may be collecting sensitive data from users, and the family and friends encouragement feature during the walk-through process may collect user preferences, information about friends and family, or usage patterns. To ensure ethical integrity:
 
 ### Informed Consent
-users must be fully aware of what data will be collected, what it will be used for, and who will have access to it. Explicit consent needs to be provided by the user before the tool can be used.
+Users must be fully aware of what data will be collected, what it will be used for, and who will have access to it. Explicit consent needs to be provided by the user before the tool can be used.
 
 ### Data security
 Tools must ensure strong security measures to prevent unauthorized access or disclosure of data. Measures such as encryption, secure data storage and data anonymization should be considered.
 
 ### Privacy
- Users should have the right to control the data they share, especially data involving messages from friends and family. At the same time, they should be able to delete their data at any time.
+Users should have the right to control the data they share, especially data involving messages from friends and family. At the same time, they should be able to delete their data at any time.
 
 ### Emotional and psychological impact
 Our prototype is designed to provide positive feedback to students suffering from social anxiety, but it is important to ensure that the tool does not unintentionally cause harm:
@@ -24,18 +24,18 @@ These tools should be used as aids, not dependencies. We have an ethical respons
 ### Peer Interaction and Feedback Ethics
 Physical encouragement devices rely on feedback from fellow students. While feedback is designed to be positive, it can lead to abuse:
 
-### Peer pressure and bullying
+Peer Pressure and Bullying: <br/>
 Peers may intentionally not press the device to exclude or pressure certain students, leading to unintended negative outcomes. Clear guidelines for use and teacher supervised interaction must be in place to ensure that the tool is used appropriately.
 
-False feedback:
+False Feedback: <br/>
 It is possible that some students may press buttons without sincere intent, leading to misleading or untrue feedback. This can be mitigated by educating students about the purpose of the device and ensuring that their use meets supportive goals.
 
 ### Autonomy and Ownership
 It is important that the use of these tools is voluntary and students should maintain control over their participation:
-Selective participation: <br/>
+Selective Participation: <br/>
 Students should have the choice to use the tools and should not feel compelled to do so. Some students may not wish to rely on technology to cope with anxiety and this choice must be respected.
 
-Customization features: <br/>
+Customization Features: <br/>
 Providing students with the ability to customize the content of feedback and encouragement allows them to maintain ownership of their experience.
 
 ### Teacher and Institutional Responsibilities
