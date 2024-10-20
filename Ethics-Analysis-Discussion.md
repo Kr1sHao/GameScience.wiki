@@ -41,6 +41,7 @@ Providing students with the ability to customize the content of feedback and enc
 
 ### Teacher and Institutional Responsibilities
 Teachers and educational institutions have a responsibility to ensure that these tools are used ethically in the classroom:
+
 Teacher Training: <br/>
 Teachers must be trained in how to ethically and effectively integrate these tools into the classroom, ensuring that they serve a supportive role rather than adding stress to students.
 
