@@ -2,11 +2,7 @@
 
 Social anxiety is a common psychological phenomenon with a wide range of effects, and it is becoming increasingly prominent in modern society. Individuals in social situations often worry excessively about negative comments from others. This constant worry can lead to significant tension, fear, and even avoidance of social activities. Social anxiety not only affects people's daily lives, but also affects many aspects such as learning and work, and has a profound negative impact on an individual's mental health.
 
-# Increasing Incidence of Social Anxiety
-
 With the rapid development of modern society, the incidence of social anxiety is also on the rise. Studies have shown that about 7% to 12% of people will experience social anxiety in their lifetime, especially with the popularity of social media, increasing competitive pressure, and the rising social expectations for individual external performance. Adolescents and young adults, especially college students and new employees, are high-risk groups for social anxiety. For these groups, social situations such as public speaking, classroom speaking, and interviews may trigger strong feelings of anxiety, affecting their social skills and self-expression.
-
-# The Role of Social Media in Exacerbating Social Anxiety
 
 In addition, the widespread use of social media has made it easier for individuals' actions and words to be exposed to the public eye, which has also increased young people's sensitivity to the opinions of others. Although interactions and feedback in online environments do not have the immediacy and directness of face-to-face social interactions, their evaluation systems may exacerbate individuals' desire for social approval and their concerns. This further increases the level of social anxiety, especially in a social and cultural atmosphere that constantly pursues social approval.
 
@@ -66,6 +62,8 @@ In summary, these three literatures support the design concepts of our two proto
 2.Physical feedback device design: through immediate positive feedback and encouragement among classmates, it simulates the effect of exposure therapy and helps speakers gradually adapt to public speaking situations and reduce anxiety.
 
 These literatures not only provide theoretical support for our prototype designs, but also provide effective references and validation on how to actually implement these designs.
+
+# Reference
 
 [1]Blöte, A. W., Kint, M. J. W., Miers, A. C., & Westenberg, P. M. (2009). The relation between public speaking anxiety and social anxiety: A review. Journal of Anxiety Disorders, 23(3), 305-313. [https://doi.org/https://doi.org/10.1016/j.janxdis.2008.11.007](https://doi.org/https:/doi.org/10.1016/j.janxdis.2008.11.007)
 
