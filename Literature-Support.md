@@ -1,16 +1,26 @@
+# Introduction: The Growing Concern of Social Anxiety
 
 Social anxiety is a common psychological phenomenon with a wide range of effects, and it is becoming increasingly prominent in modern society. Individuals in social situations often worry excessively about negative comments from others. This constant worry can lead to significant tension, fear, and even avoidance of social activities. Social anxiety not only affects people's daily lives, but also affects many aspects such as learning and work, and has a profound negative impact on an individual's mental health.
 
+# Increasing Incidence of Social Anxiety
+
 With the rapid development of modern society, the incidence of social anxiety is also on the rise. Studies have shown that about 7% to 12% of people will experience social anxiety in their lifetime, especially with the popularity of social media, increasing competitive pressure, and the rising social expectations for individual external performance. Adolescents and young adults, especially college students and new employees, are high-risk groups for social anxiety. For these groups, social situations such as public speaking, classroom speaking, and interviews may trigger strong feelings of anxiety, affecting their social skills and self-expression.
 
+# The Role of Social Media in Exacerbating Social Anxiety
+
 In addition, the widespread use of social media has made it easier for individuals' actions and words to be exposed to the public eye, which has also increased young people's sensitivity to the opinions of others. Although interactions and feedback in online environments do not have the immediacy and directness of face-to-face social interactions, their evaluation systems may exacerbate individuals' desire for social approval and their concerns. This further increases the level of social anxiety, especially in a social and cultural atmosphere that constantly pursues social approval.
+
+# The Importance of Understanding and Addressing Social Anxiety
 
 Against this background, it is particularly important to understand the causes of social anxiety and explore effective interventions. Psychological treatments, particularly cognitive behavioral therapy (CBT), have been widely used to alleviate social anxiety disorder. CBT helps patients identify and challenge irrational beliefs, change negative automatic thoughts, and reduce fear of social situations through gradual exposure to social situations. Exposure therapy, as part of CBT, helps individuals reduce avoidance behaviors in response to social stress by gradually increasing their adaptability in fearful situations, thereby improving coping skills.
 
 Social anxiety disorders are highly prevalent, especially among adolescents and young adults. Social anxiety is often triggered or exacerbated by social stressors that students face on campus, such as public speaking, answering questions in class, or social events. Intervention strategies in the school setting are particularly important for this reason. Through peer support, social skills training, and group therapy, schools can provide an environment that is conducive to reducing students' social anxiety and helping them gradually adapt to and cope with social challenges on campus.
 
+# Societal Expectations and the Rise of Social Anxiety
+
 The impact of social anxiety disorder is exacerbated by modern social expectations and pressures to compete, so understanding these psychosocial phenomena in their social and cultural context is important for designing effective interventions and treatments. This not only helps improve an individual's social performance, but also alleviates the negative mental health problems caused by anxiety.
 
+# Supporting Literature and Insights for Prototype Design
 
 First, the study by Harvey et al. highlights the tendency of socially anxious individuals to focus internally on self-monitoring when faced with social situations such as public speaking, leading to negative evaluations of their own performance. This research points to the ability to correct socially anxious people's distorted perceptions of their self-performance through, for example, video feedback, thereby improving their self-evaluations. This finding provides theoretical support for the design of our first web prototype, particularly the teleprompter and friends-and-family encouragement features, which can improve students' perceptions of performance and reduce anxiety by enhancing positive feedback.
 
