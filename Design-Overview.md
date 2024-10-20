@@ -49,7 +49,8 @@ After analysing the data, our team further discussed and decided to focus the pr
 Once we identified the specific problem, our team engaged in brainstorming sessions to explore potential solutions. 
 ![](https://github.com/Kr1sHao/GameScience/blob/main/Prototyping%20Process%20Builds/Prototype%20Ideation%20Brainstorming.jpg)
 After discussions, we envisioned a project prototype that combines the concepts of social and mobile applications. The prototype is a mobile application with a teleprompter webpage with multiplayer online and encouragement features. When a user is giving a classroom presentation, students or friends offstage can send encouraging words and emoticons through the app to help ease the speaker's anxiety in the moment. Finally, We completed the low-fidelity and high-fidelity designs for the first version of the prototype prior to the Week 8 stand-up meeting.
-【图片证据】
+![](https://github.com/Kr1sHao/GameScience/blob/main/Prototyping%20Process%20Builds/Low%20Fidelity/Lowfi%20Overview.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Prototyping%20Process%20Builds/High%20Fidelity/Highfi%20Overview.jpg)
 
 After completing the first version of the design, we invited the users who participated in the initial research to conduct user testing of our Figma prototype. Most of the users gave feedback that typing and sending encouraging messages during a speech tends to distract the audience, and even makes the speaker mistakenly think that he/she is not performing well, which in turn increases anxiety. In addition, some users pointed out that when the speaker is on stage, most of his/her attention is focused on the content of the speech, and he/she is not able to read the encouragement messages.
 ![](https://github.com/Kr1sHao/GameScience/blob/main/Photos/User%20Testing/User%20Testing1.jpg)
