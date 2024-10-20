@@ -18,7 +18,7 @@ Our prototype is designed to provide positive feedback to students suffering fro
 Pressure to perform: <br/>
 While the thumbs-up device is designed to boost students' confidence, it also has the potential to make some students feel more pressured by focusing too much on feedback. For this reason, the tools should emphasize support rather than evaluation, and we designed a protection feature to prevent distraction or frequent use of the encouragement device by the audience, so that each user can only touch it once in a row, and only after another audience member has touched it can they click on the touch again to create a response, thus restraining the audience from frequent manipulation that could lead to distraction.
 
-Tool dependency: <br/>
+Tool Dependency: <br/>
 These tools should be used as aids, not dependencies. We have an ethical responsibility to ensure that students do not become overly dependent on tools and are able to independently improve their self-confidence.
 
 ### Peer Interaction and Feedback Ethics
@@ -32,6 +32,7 @@ It is possible that some students may press buttons without sincere intent, lead
 
 ### Autonomy and Ownership
 It is important that the use of these tools is voluntary and students should maintain control over their participation:
+
 Selective Participation: <br/>
 Students should have the choice to use the tools and should not feel compelled to do so. Some students may not wish to rely on technology to cope with anxiety and this choice must be respected.
 
