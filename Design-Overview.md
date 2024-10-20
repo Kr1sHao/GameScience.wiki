@@ -73,32 +73,8 @@ To help students cope with this dilemma effectively, we have designed a solution
 Through this project, we hope to effectively alleviate students' anxiety during presentations and enable them to express themselves more confidently in the classroom.
 
 # Design Progress
-After the team was formed in the sixth week, we chose a topic we were all interested in - ‘Social anxiety faced by college students in their daily campus life’ as the research direction of the team project based on the problem areas recommended by the teaching team. In order to explore this issue more deeply, we plan to understand the needs of our target users through both questionnaires and interviews. In the process, we collected 21 questionnaires and conducted in-depth interviews with 6 university students. Below are the details of the questionnaire data we collected and the interview transcripts:
-![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question1.png)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question2.png)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question3.png)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question4.png)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question5.png)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question6.png)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question7.png)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question8.png)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question9.png)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question10.png)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question11.png)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript1_Page_1.jpg)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript1_Page_2.jpg)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript2_Page_1.jpg)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript2_Page_2.jpg)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript3_Page_1.jpg)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript3_Page_2.jpg)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript4_Page_1.jpg)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript4_Page_2.jpg)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript5_Page_1.jpg)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript5_Page_2.jpg)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript5_Page_3.jpg)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript6_Page_1.jpg)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript6_Page_2.jpg)
-![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript6_Page_3.jpg)
+After the team was formed in the sixth week, we chose a topic we were all interested in - ‘Social anxiety faced by college students in their daily campus life’ as the research direction of the team project based on the problem areas recommended by the teaching team. In order to explore this issue more deeply, we plan to understand the needs of our target users through both questionnaires and interviews. In the process, we collected 21 questionnaires and conducted in-depth interviews with 6 university students(More user research information details please transfer to appendix). 
+
 Through in-depth analyses of these data, we found that college students commonly experience social anxiety in the campus environment, especially in specific scenarios, such as public speaking, group discussions, and face-to-face social interactions. The majority of respondents indicated that when speaking in class, they tended to worry about expressing themselves inappropriately or were afraid of being criticised, thus further exacerbating their anxiety. For example, some students mentioned that they were often afraid to actively participate in group discussions for fear of saying the wrong thing or being rejected by their peers.
 
 Further analyses showed that the main triggers of social anxiety included worries about one's own performance, fear of being misunderstood, and hypersensitivity to others' evaluations. Anxiety was particularly acute when students interacted with new peers or faced cultural differences. Many students feel stressed when they worry that their performance in public or in team activities will not meet the expectations of others. For example, during presentations, some students feel anxious because of poor language fluency or fear of making mistakes. In the face of these anxieties, most students use coping strategies such as deep breathing, interacting with familiar friends, or reducing their social activities; however, these methods only provide short-term relief and do not address the root cause of the problem.
@@ -128,3 +104,32 @@ Wang Liao: User Research, Prototype Development, Poster Design, User Testing, Pr
 Kris Yang: Prototype Develoment, Poster Design, Persona, User Testing, Prototype Ideation，Prototype Design<br/>
 Xulong Wen: Literature review, User Research, Storyboard, Prototype Ideation, Ethical Analysis<br/>
 Haoxin Fan: Literature review, User Research, Prototype Ideation
+
+# Appendix
+## Questionnarie Data
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question1.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question2.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question3.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question4.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question5.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question6.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question7.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question8.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question9.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question10.png)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Questionnaire%20Data/Questionnaire%20Question11.png)
+## Interview Transcript
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript1_Page_1.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript1_Page_2.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript2_Page_1.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript2_Page_2.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript3_Page_1.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript3_Page_2.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript4_Page_1.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript4_Page_2.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript5_Page_1.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript5_Page_2.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript5_Page_3.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript6_Page_1.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript6_Page_2.jpg)
+![](https://github.com/Kr1sHao/GameScience/blob/main/Interview%20Transcript/Interview%20Transcript6_Page_3.jpg)
