@@ -1,7 +1,7 @@
 The ethical implications of prototyping and implementation were considered during the development process. The following are the key ethical considerations that were taken into account.
 
 ### User Privacy and Data Protection
-We have designed web tools that may be collecting sensitive data from users, and the family and friends encouragement feature during the walk-through process may collect user preferences, information about friends and family, or usage patterns. To ensure ethical integrity:
+We have designed web tools that may be collecting sensitive data from users, and the family and friends encouragement feature during the walk-through process may collect user preferences, information about friends and family, or usage patterns.
 
 ### Informed Consent
 Users must be fully aware of what data will be collected, what it will be used for, and who will have access to it. Explicit consent needs to be provided by the user before the tool can be used.
