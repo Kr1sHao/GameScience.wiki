@@ -2,8 +2,6 @@
 ![](https://github.com/Kr1sHao/GameScience/blob/main/Poster/GameScience-SPEECHEASY-Poster.jpg)
 
 # Prototype
-## SpeechEasy
-
 ### Overview
 **SpeechEasy** is a software and hardware solution designed to help international students alleviate speech anxiety during presentations. The system consists of two components:
 
@@ -64,7 +62,7 @@
   - `script.js`: JavaScript file that handles the communication between the Arduino and the prompter.
   - `styles.css`: Styling for the prompter interface.
 
-[Prototype Codebase](https://github.com/Kr1sHao/GameScience/tree/main/Codebase)
+For more information on the prototype implementation code, please visit: [Prototype Codebase](https://github.com/Kr1sHao/GameScience/tree/main/Codebase)
 ![](https://github.com/Kr1sHao/GameScience/blob/main/Prototyping%20Process%20Builds/Final%20Prototype.jpg)
 
 # Summary
