@@ -1,11 +1,11 @@
-## What we Finished:
+## What we Finished
 1. User Testing: Wang Liao, Kris Yang<br/>
 2. Literature Review: Haoxin Fan, Xulong Wen<br/>
 3. Ethical Analysis: Xulong Wen<br/>
 4. Prototype Iteration & Development: Wang Liao, Kris Yang<br/>
 5. Storyboard: Xulong Wen<br/>
 
-## Nest Step:
+## Nest Step
 1. Exhibition Poster Design: Kris Yang<br/>
 2. Exhibition Poster Content: Wang Liao<br/>
 3. Exhibition Poster Print: Kris Yang<br/>
