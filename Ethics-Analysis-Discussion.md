@@ -1,4 +1,4 @@
-The ethical implications of prototyping and implementation were considered during the development process. The following are the key ethical considerations that were taken into account:
+The ethical implications of prototyping and implementation were considered during the development process. The following are the key ethical considerations that were taken into account.
 
 ### User Privacy and Data Protection
 We have designed web tools that may be collecting sensitive data from users, and the family and friends encouragement feature during the walk-through process may collect user preferences, information about friends and family, or usage patterns. To ensure ethical integrity:
